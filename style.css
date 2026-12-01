@@ -78,3 +78,14 @@ footer{background:var(--navy);color:#7f92b8;text-align:center;padding:0 0 30px;f
 .pg li{margin-bottom:8px}.ph{border:2px dashed var(--or);border-radius:14px;padding:18px;color:var(--mut)}
 .btn{display:inline-block;background:var(--or);color:#fff;padding:12px 24px;border-radius:99px;text-decoration:none;font:700 1rem var(--h)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.ground{position:absolute;left:0;right:0;top:58%;bottom:0;background:#0d1f42}
+.bld{position:absolute;bottom:42%;z-index:1;min-width:64px;background:linear-gradient(90deg,#1e3a70,#122850);border-radius:4px 4px 0 0}
+.bld::before{content:"";position:absolute;inset:12px 8px 0;background:repeating-linear-gradient(90deg,transparent 0 16px,#10244a 16px 20px),repeating-linear-gradient(0deg,transparent 0 14px,#10244a 14px 18px),linear-gradient(#3b66b5,#25427a);opacity:.85}
+.walker{z-index:2;width:52px}.walker.r2{width:58px}
+.walker.rl{animation-name:walkr}
+@keyframes walkr{from{transform:translateX(calc(100vw + 90px))}to{transform:translateX(-90px)}}
+.rl .f{transform:scaleX(-1)}
+.me p.s{font-size:1.05rem;max-width:46ch;margin:14px auto 0;color:#8fa2c8}
+.about p+p{margin-top:16px}.sub{margin-top:56px;font-size:1.3rem}
+@media (max-height:760px){.photo{width:140px;height:140px}.me{gap:14px}}
